@@ -4,7 +4,8 @@
 
 ## الروابط المباشرة
 - **صفحة التحميل والتجربة:** https://eppert22hh4d-debug.github.io/horizon-parkour/
-- **تحميل ملف APK المباشر:** https://github.com/eppert22hh4d-debug/horizon-parkour/releases/download/v1.0.0/horizon-parkour.apk
+- **تحميل ملف APK المباشر:** https://eppert22hh4d-debug.github.io/horizon-parkour/horizon-parkour.apk
+- **الرابط البديل للملف:** https://github.com/eppert22hh4d-debug/horizon-parkour/raw/main/horizon-parkour.apk
 - **العب مباشرة في المتصفح:** https://eppert22hh4d-debug.github.io/horizon-parkour/play.html
 
 ## معلومات ملف APK
